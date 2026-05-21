@@ -1,0 +1,11 @@
+{
+  "colab_url": "https://giant-fans-rest.loca.lt",
+  "exclude_dirs": [
+    ".git",
+    "node_modules",
+    "dist",
+    ".vite",
+    "backend",
+    "frontend"
+  ]
+}
